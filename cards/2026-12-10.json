@@ -3,18 +3,18 @@
     "ES": {
       "prior_day": "2026-12-09",
       "settle": 7266.75,
-      "last": 7205.25,
-      "change": -61.5,
-      "change_pct": -0.85,
-      "vol": 20.76,
-      "sd": 95.03,
+      "last": 7202.75,
+      "change": -64.0,
+      "change_pct": -0.88,
+      "vol": 21.96,
+      "sd": 100.52,
       "sd_levels": {
-        "+2\u03c3": 7456.75,
-        "+1\u03c3": 7361.75,
-        "+\u00bd\u03c3": 7314.25,
-        "-\u00bd\u03c3": 7219.25,
-        "-1\u03c3": 7171.75,
-        "-2\u03c3": 7076.75
+        "+2\u03c3": 7467.75,
+        "+1\u03c3": 7367.25,
+        "+\u00bd\u03c3": 7317.0,
+        "-\u00bd\u03c3": 7216.5,
+        "-1\u03c3": 7166.25,
+        "-2\u03c3": 7065.75
       },
       "pivots": {
         "R2": 7373.75,
@@ -32,18 +32,18 @@
     "NQ": {
       "prior_day": "2026-12-09",
       "settle": 26868.5,
-      "last": 26763.0,
-      "change": -105.5,
-      "change_pct": -0.39,
-      "vol": 28.98,
-      "sd": 490.5,
+      "last": 26717.25,
+      "change": -151.25,
+      "change_pct": -0.56,
+      "vol": 30.67,
+      "sd": 519.11,
       "sd_levels": {
-        "+2\u03c3": 27849.5,
-        "+1\u03c3": 27359.0,
-        "+\u00bd\u03c3": 27113.75,
-        "-\u00bd\u03c3": 26623.25,
-        "-1\u03c3": 26378.0,
-        "-2\u03c3": 25887.5
+        "+2\u03c3": 27906.75,
+        "+1\u03c3": 27387.5,
+        "+\u00bd\u03c3": 27128.0,
+        "-\u00bd\u03c3": 26609.0,
+        "-1\u03c3": 26349.5,
+        "-2\u03c3": 25830.25
       },
       "pivots": {
         "R2": 27375.75,
@@ -59,6 +59,6 @@
       "position": "inside \u00bd\u03c3 of settlement"
     }
   },
-  "caption": "ES & NQ premarket levels, Thu Dec 10\n\nES 1\u03c3 \u00b195 pts (VIX 20.8), 0.6\u03c3 below settlement\nNQ 1\u03c3 \u00b1490 pts (VXN 29.0), inside \u00bd\u03c3 of settlement\n\nbuyittradeit.com/expected-move\n#ES_F #NQ_F #futures #daytrading",
-  "alt": "Premarket levels card. ES: last 7,205.25, settlement 7,266.75. Std dev levels: +2\u03c3 7,456.75, +1\u03c3 7,361.75, +\u00bd\u03c3 7,314.25, -\u00bd\u03c3 7,219.25, -1\u03c3 7,171.75, -2\u03c3 7,076.75. Pivots: R2 7,373.75, R1 7,320.25, P 7,241.75, S1 7,188.25, S2 7,109.75. Overnight high 7,302.00, low 7,169.00. NQ: last 26,763.00, settlement 26,868.50. Std dev levels: +2\u03c3 27,849.50, +1\u03c3 27,359.00, +\u00bd\u03c3 27,113.75, -\u00bd\u03c3 26,623.25, -1\u03c3 26,378.00, -2\u03c3 25,887.50. Pivots: R2 27,375.75, R1 27,122.25, P 26,746.25, S1 26,492.75, S2 26,116.75. Overnight high 27,058.00, low 26,323.75. Not financial advice."
+  "caption": "ES & NQ premarket levels, Thu Dec 10\n\nES 1\u03c3 \u00b1101 pts (VIX 22.0), 0.6\u03c3 below settlement\nNQ 1\u03c3 \u00b1519 pts (VXN 30.7), inside \u00bd\u03c3 of settlement\n\nbuyittradeit.com/expected-move\n#ES_F #NQ_F #futures #daytrading",
+  "alt": "Premarket levels card. ES: last 7,202.75, settlement 7,266.75. Std dev levels: +2\u03c3 7,467.75, +1\u03c3 7,367.25, +\u00bd\u03c3 7,317.00, -\u00bd\u03c3 7,216.50, -1\u03c3 7,166.25, -2\u03c3 7,065.75. Pivots: R2 7,373.75, R1 7,320.25, P 7,241.75, S1 7,188.25, S2 7,109.75. Overnight high 7,302.00, low 7,169.00. NQ: last 26,717.25, settlement 26,868.50. Std dev levels: +2\u03c3 27,906.75, +1\u03c3 27,387.50, +\u00bd\u03c3 27,128.00, -\u00bd\u03c3 26,609.00, -1\u03c3 26,349.50, -2\u03c3 25,830.25. Pivots: R2 27,375.75, R1 27,122.25, P 26,746.25, S1 26,492.75, S2 26,116.75. Overnight high 27,058.00, low 26,323.75. Not financial advice."
 }
