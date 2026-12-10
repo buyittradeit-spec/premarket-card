@@ -1,0 +1,2 @@
+Inter (Inter-*.otf) - Copyright the Inter Project Authors (https://github.com/rsms/inter). SIL Open Font License 1.1.
+DejaVu Sans Mono (DejaVuSansMono-Bold.ttf) - Bitstream Vera / DejaVu fonts license (free to use and redistribute).
