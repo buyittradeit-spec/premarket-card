@@ -2,10 +2,12 @@ name: Premarket Levels Card
 
 on:
   schedule:
-    # 7:45 AM Eastern year-round: one cron fires on EST, the other on EDT.
-    # The script skips the one outside 7:00-9:25 ET and never posts twice a day.
+    # 7:45 AM Eastern year-round, with backups 30/60/90 min later in case GitHub skips a
+    # scheduled run. The script only acts between 7:40 and 9:25 ET and never posts twice a day.
     - cron: "45 11 * * 1-5"
+    - cron: "15 12 * * 1-5"
     - cron: "45 12 * * 1-5"
+    - cron: "15 13 * * 1-5"
   workflow_dispatch:
     inputs:
       force:

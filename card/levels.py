@@ -22,7 +22,9 @@ def compute(d: dict, now: datetime) -> dict:
     """d = {'intraday': bars, 'daily': bars, 'vol': float}."""
     bars = d["intraday"]
     today = now.date()
-    prior_days = sorted({_et(b).date() for b in bars if _et(b).date() < today
+    closed_today = now.time() >= time(16, 15)   # after the close, today's session is the "prior" one
+    prior_days = sorted({_et(b).date() for b in bars
+                         if (_et(b).date() < today or (closed_today and _et(b).date() == today))
                          and time(9, 30) <= _et(b).time() < time(16, 15)})
     if not prior_days:
         raise RuntimeError("No prior regular session in intraday data")
@@ -77,3 +79,14 @@ HOLIDAYS = {
 
 def is_trading_day(d: date) -> bool:
     return d.weekday() < 5 and d.isoformat() not in HOLIDAYS
+
+
+def target_day(now: datetime) -> date:
+    """The session the card is FOR: today before the 4:15 PM close, else the next trading day."""
+    from datetime import timedelta
+    d = now.date()
+    if now.time() >= time(16, 15) or not is_trading_day(d):
+        d += timedelta(days=1)
+        while not is_trading_day(d):
+            d += timedelta(days=1)
+    return d

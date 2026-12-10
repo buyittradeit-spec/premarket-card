@@ -72,13 +72,18 @@ def _now_row(d, x, ry, w, row_h, last):
     d.text((x + w - 28, ry + row_h / 2), fmt(last), font=MONO(26), fill=AMBER, anchor="rm")
 
 
-def render(levels: dict, now: datetime, out: Path) -> Path:
+def render(levels: dict, now: datetime, out: Path, target=None) -> Path:
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
     # header
     d.rectangle([0, 0, W, 8], fill=AMBER)
-    d.text((48, 44), "PREMARKET LEVELS", font=BLACK(58), fill=AMBER)
-    d.text((48, 118), now.strftime("%A · %b %-d, %Y") + now.strftime("  ·  %-I:%M %p ET"), font=SEMI(28), fill=TEXT)
+    target = target or now.date()
+    d.text((48, 44), "PREMARKET LEVELS" if target == now.date() else f"LEVELS FOR {target:%a %b %-d}".upper(), font=BLACK(58), fill=AMBER)
+    if target == now.date():
+        sub = now.strftime("%A · %b %-d, %Y  ·  %-I:%M %p ET")
+    else:
+        sub = f"For {target:%A · %b %-d, %Y}  ·  as of {now:%a %-I:%M %p} ET"
+    d.text((48, 118), sub, font=SEMI(28), fill=TEXT)
     d.text((W - 48, 58), "BUYITTRADEIT", font=BLACK(30), fill=WHITE, anchor="ra")
     d.text((W - 48, 98), "free trader tools", font=REG(22), fill=GRAY, anchor="ra")
 

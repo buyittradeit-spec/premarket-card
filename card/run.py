@@ -13,10 +13,12 @@ ROOT = Path(__file__).resolve().parent.parent
 ET = levels.ET
 
 
-def caption(lv: dict, now: datetime) -> str:
+def caption(lv: dict, now: datetime, target=None) -> str:
     es, nq = lv["ES"], lv["NQ"]
-    day = now.strftime("%a %b %-d")
-    return (f"ES & NQ premarket levels, {day}\n\n"
+    target = target or now.date()
+    day = target.strftime("%a %b %-d")
+    head = f"premarket levels, {day}" if target == now.date() else f"levels for {day}"
+    return (f"ES & NQ {head}\n\n"
             f"ES 1σ ±{es['sd']:.0f} pts (VIX {es['vol']:.1f}), {es['position']}\n"
             f"NQ 1σ ±{nq['sd']:.0f} pts (VXN {nq['vol']:.1f}), {nq['position']}\n\n"
             f"buyittradeit.com/expected-move\n"
@@ -43,8 +45,8 @@ def main() -> int:
         print(f"{now:%a %Y-%m-%d} is not a trading day — skipping.")
         return 0
     hm = now.hour * 60 + now.minute
-    if not force and not (7 * 60 <= hm < 9 * 60 + 25):
-        print(f"{now:%H:%M} ET is outside the 7:00-9:25 premarket window — skipping.")
+    if not force and not (7 * 60 + 40 <= hm < 9 * 60 + 25):
+        print(f"{now:%H:%M} ET is outside the 7:40-9:25 premarket window — skipping.")
         return 0
     marker = ROOT / "cards" / f"{now:%Y-%m-%d}.posted"
     if not force and marker.exists():
@@ -53,10 +55,11 @@ def main() -> int:
 
     snap = data.snapshot(now)
     lv = {sym: levels.compute(snap[sym], now) for sym in ("ES", "NQ")}
-    stem = now.strftime("%Y-%m-%d")
+    target = levels.target_day(now)
+    stem = target.strftime("%Y-%m-%d")
     marker = ROOT / "cards" / f"{stem}.posted"
-    img = render.render(lv, now, ROOT / "cards" / f"{stem}.png")
-    text, alt = caption(lv, now), alt_text(lv)
+    img = render.render(lv, now, ROOT / "cards" / f"{stem}.png", target)
+    text, alt = caption(lv, now, target), alt_text(lv)
     (ROOT / "cards" / f"{stem}.json").write_text(json.dumps({"levels": lv, "caption": text, "alt": alt}, indent=2))
     print(text, "\n")
 
