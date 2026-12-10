@@ -3,18 +3,18 @@
     "ES": {
       "prior_day": "2026-12-09",
       "settle": 7266.75,
-      "last": 7236.5,
-      "change": -30.25,
-      "change_pct": -0.42,
-      "vol": 20.39,
-      "sd": 93.34,
+      "last": 7205.25,
+      "change": -61.5,
+      "change_pct": -0.85,
+      "vol": 20.76,
+      "sd": 95.03,
       "sd_levels": {
-        "+2\u03c3": 7453.5,
-        "+1\u03c3": 7360.0,
-        "+\u00bd\u03c3": 7313.5,
-        "-\u00bd\u03c3": 7220.0,
-        "-1\u03c3": 7173.5,
-        "-2\u03c3": 7080.0
+        "+2\u03c3": 7456.75,
+        "+1\u03c3": 7361.75,
+        "+\u00bd\u03c3": 7314.25,
+        "-\u00bd\u03c3": 7219.25,
+        "-1\u03c3": 7171.75,
+        "-2\u03c3": 7076.75
       },
       "pivots": {
         "R2": 7373.75,
@@ -27,30 +27,30 @@
       "prior_low": 7163.25,
       "on_high": 7302.0,
       "on_low": 7169.0,
-      "position": "inside \u00bd\u03c3 of settlement"
+      "position": "0.6\u03c3 below settlement"
     },
     "NQ": {
       "prior_day": "2026-12-09",
-      "settle": 26870.25,
-      "last": 26925.75,
-      "change": 55.5,
-      "change_pct": 0.21,
-      "vol": 28.86,
-      "sd": 488.5,
+      "settle": 26868.5,
+      "last": 26763.0,
+      "change": -105.5,
+      "change_pct": -0.39,
+      "vol": 28.98,
+      "sd": 490.5,
       "sd_levels": {
-        "+2\u03c3": 27847.25,
-        "+1\u03c3": 27358.75,
-        "+\u00bd\u03c3": 27114.5,
-        "-\u00bd\u03c3": 26626.0,
-        "-1\u03c3": 26381.75,
-        "-2\u03c3": 25893.25
+        "+2\u03c3": 27849.5,
+        "+1\u03c3": 27359.0,
+        "+\u00bd\u03c3": 27113.75,
+        "-\u00bd\u03c3": 26623.25,
+        "-1\u03c3": 26378.0,
+        "-2\u03c3": 25887.5
       },
       "pivots": {
-        "R2": 27376.5,
-        "R1": 27123.25,
-        "P": 26747.0,
-        "S1": 26493.75,
-        "S2": 26117.5
+        "R2": 27375.75,
+        "R1": 27122.25,
+        "P": 26746.25,
+        "S1": 26492.75,
+        "S2": 26116.75
       },
       "prior_high": 27000.0,
       "prior_low": 26370.5,
@@ -59,6 +59,6 @@
       "position": "inside \u00bd\u03c3 of settlement"
     }
   },
-  "caption": "ES & NQ premarket levels, Thu Dec 10\n\nES 1\u03c3 \u00b193 pts (VIX 20.4), inside \u00bd\u03c3 of settlement\nNQ 1\u03c3 \u00b1488 pts (VXN 28.9), inside \u00bd\u03c3 of settlement\n\nbuyittradeit.com/expected-move\n#ES_F #NQ_F #futures #daytrading",
-  "alt": "Premarket levels card. ES: last 7,236.50, settlement 7,266.75. Std dev levels: +2\u03c3 7,453.50, +1\u03c3 7,360.00, +\u00bd\u03c3 7,313.50, -\u00bd\u03c3 7,220.00, -1\u03c3 7,173.50, -2\u03c3 7,080.00. Pivots: R2 7,373.75, R1 7,320.25, P 7,241.75, S1 7,188.25, S2 7,109.75. Overnight high 7,302.00, low 7,169.00. NQ: last 26,925.75, settlement 26,870.25. Std dev levels: +2\u03c3 27,847.25, +1\u03c3 27,358.75, +\u00bd\u03c3 27,114.50, -\u00bd\u03c3 26,626.00, -1\u03c3 26,381.75, -2\u03c3 25,893.25. Pivots: R2 27,376.50, R1 27,123.25, P 26,747.00, S1 26,493.75, S2 26,117.50. Overnight high 27,058.00, low 26,323.75. Not financial advice."
+  "caption": "ES & NQ premarket levels, Thu Dec 10\n\nES 1\u03c3 \u00b195 pts (VIX 20.8), 0.6\u03c3 below settlement\nNQ 1\u03c3 \u00b1490 pts (VXN 29.0), inside \u00bd\u03c3 of settlement\n\nbuyittradeit.com/expected-move\n#ES_F #NQ_F #futures #daytrading",
+  "alt": "Premarket levels card. ES: last 7,205.25, settlement 7,266.75. Std dev levels: +2\u03c3 7,456.75, +1\u03c3 7,361.75, +\u00bd\u03c3 7,314.25, -\u00bd\u03c3 7,219.25, -1\u03c3 7,171.75, -2\u03c3 7,076.75. Pivots: R2 7,373.75, R1 7,320.25, P 7,241.75, S1 7,188.25, S2 7,109.75. Overnight high 7,302.00, low 7,169.00. NQ: last 26,763.00, settlement 26,868.50. Std dev levels: +2\u03c3 27,849.50, +1\u03c3 27,359.00, +\u00bd\u03c3 27,113.75, -\u00bd\u03c3 26,623.25, -1\u03c3 26,378.00, -2\u03c3 25,887.50. Pivots: R2 27,375.75, R1 27,122.25, P 26,746.25, S1 26,492.75, S2 26,116.75. Overnight high 27,058.00, low 26,323.75. Not financial advice."
 }
