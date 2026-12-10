@@ -1,0 +1,64 @@
+{
+  "levels": {
+    "ES": {
+      "prior_day": "2026-12-08",
+      "settle": 7255.0,
+      "last": 7189.5,
+      "change": -65.5,
+      "change_pct": -0.9,
+      "vol": 20.73,
+      "sd": 94.74,
+      "sd_levels": {
+        "+2\u03c3": 7444.5,
+        "+1\u03c3": 7349.75,
+        "+\u00bd\u03c3": 7302.25,
+        "-\u00bd\u03c3": 7207.75,
+        "-1\u03c3": 7160.25,
+        "-2\u03c3": 7065.5
+      },
+      "pivots": {
+        "R2": 7313.25,
+        "R1": 7284.0,
+        "P": 7248.5,
+        "S1": 7219.25,
+        "S2": 7183.75
+      },
+      "prior_high": 7277.5,
+      "prior_low": 7212.75,
+      "on_high": 7302.0,
+      "on_low": 7136.5,
+      "position": "0.7\u03c3 below settlement"
+    },
+    "NQ": {
+      "prior_day": "2026-12-08",
+      "settle": 26692.0,
+      "last": 26436.25,
+      "change": -255.75,
+      "change_pct": -0.96,
+      "vol": 28.87,
+      "sd": 485.43,
+      "sd_levels": {
+        "+2\u03c3": 27662.75,
+        "+1\u03c3": 27177.5,
+        "+\u00bd\u03c3": 26934.75,
+        "-\u00bd\u03c3": 26449.25,
+        "-1\u03c3": 26206.5,
+        "-2\u03c3": 25721.25
+      },
+      "pivots": {
+        "R2": 27004.75,
+        "R1": 26848.25,
+        "P": 26665.25,
+        "S1": 26508.75,
+        "S2": 26325.75
+      },
+      "prior_high": 26821.5,
+      "prior_low": 26482.0,
+      "on_high": 27058.0,
+      "on_low": 26310.0,
+      "position": "0.5\u03c3 below settlement"
+    }
+  },
+  "caption": "ES & NQ premarket levels, Wed Dec 9\n\nES 1\u03c3 \u00b195 pts (VIX 20.7), 0.7\u03c3 below settlement\nNQ 1\u03c3 \u00b1485 pts (VXN 28.9), 0.5\u03c3 below settlement\n\nbuyittradeit.com/expected-move\n#ES_F #NQ_F #futures #daytrading",
+  "alt": "Premarket levels card. ES: last 7,189.50, settlement 7,255.00. Std dev levels: +2\u03c3 7,444.50, +1\u03c3 7,349.75, +\u00bd\u03c3 7,302.25, -\u00bd\u03c3 7,207.75, -1\u03c3 7,160.25, -2\u03c3 7,065.50. Pivots: R2 7,313.25, R1 7,284.00, P 7,248.50, S1 7,219.25, S2 7,183.75. Overnight high 7,302.00, low 7,136.50. NQ: last 26,436.25, settlement 26,692.00. Std dev levels: +2\u03c3 27,662.75, +1\u03c3 27,177.50, +\u00bd\u03c3 26,934.75, -\u00bd\u03c3 26,449.25, -1\u03c3 26,206.50, -2\u03c3 25,721.25. Pivots: R2 27,004.75, R1 26,848.25, P 26,665.25, S1 26,508.75, S2 26,325.75. Overnight high 27,058.00, low 26,310.00. Not financial advice."
+}
