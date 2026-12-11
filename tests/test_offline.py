@@ -34,8 +34,9 @@ def main():
     now = datetime.now(ET).replace(hour=7, minute=45, second=0, microsecond=0)
     while not levels.is_trading_day(now.date()):
         now += timedelta(days=1)
-    lv = {"ES": levels.compute({"intraday": fake_bars(6985, now), "vol": 16.4}, now),
-          "NQ": levels.compute({"intraday": fake_bars(26890, now), "vol": 21.8}, now)}
+    from card.data import active_contract
+    lv = {"ES": levels.compute({"intraday": fake_bars(6985, now), "vol": 16.4, "contract": active_contract("ES", now.date())}, now),
+          "NQ": levels.compute({"intraday": fake_bars(26890, now), "vol": 21.8, "contract": active_contract("NQ", now.date())}, now)}
     for k in ("ES", "NQ"):
         x = lv[k]
         assert x["sd_levels"]["+1σ"] > x["settle"] > x["sd_levels"]["-1σ"]
@@ -45,6 +46,7 @@ def main():
     text = run.caption(lv, now)
     facets = post._facets(text)
     assert len(text) <= 300, len(text)
+    assert "ESH7" in text or "ESM7" in text or "ESZ7" in text or "ESU7" in text, text
     assert any(f["features"][0]["$type"].endswith("#link") for f in facets)
     print(text)
     print("\nalt:", run.alt_text(lv)[:200], "...")

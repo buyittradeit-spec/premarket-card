@@ -40,7 +40,8 @@ def panel(d: ImageDraw.ImageDraw, x: int, y: int, w: int, h: int, sym: str, lv: 
     d.rounded_rectangle([x, y, x + w, y + h], 22, fill=PANEL, outline=LINE, width=2)
     pad = 28
     d.text((x + pad, y + 22), sym, font=BLACK(64), fill=WHITE)
-    d.text((x + pad + 118, y + 44), "futures", font=REG(26), fill=GRAY)
+    c = lv.get("contract") or {}
+    d.text((x + pad + 118, y + 44), f"{c['code']} · {c['label']}" if c.get("code") else "futures", font=REG(26), fill=GRAY)
     chg_col = GREEN if lv["change"] >= 0 else RED
     sign = "+" if lv["change"] >= 0 else ""
     d.text((x + pad, y + 102), fmt(lv["last"]), font=BOLD(44), fill=TEXT)

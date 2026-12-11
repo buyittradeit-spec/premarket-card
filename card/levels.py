@@ -49,6 +49,7 @@ def compute(d: dict, now: datetime) -> dict:
     pivots = {"R2": p + (hi - lo), "R1": 2 * p - lo, "P": p, "S1": 2 * p - hi, "S2": p - (hi - lo)}
 
     return {
+        "contract": d.get("contract", {}),
         "prior_day": pday.isoformat(),
         "settle": rt(settle), "last": rt(last),
         "change": rt(last - settle), "change_pct": round((last - settle) / settle * 100, 2),

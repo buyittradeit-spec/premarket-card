@@ -18,6 +18,8 @@ def caption(lv: dict, now: datetime, target=None) -> str:
     target = target or now.date()
     day = target.strftime("%a %b %-d")
     head = f"premarket levels, {day}" if target == now.date() else f"levels for {day}"
+    ce, cn = es.get("contract", {}).get("code"), nq.get("contract", {}).get("code")
+    head += f" ({ce}/{cn})" if ce and cn else ""
     return (f"ES & NQ {head}\n\n"
             f"ES 1σ ±{es['sd']:.0f} pts (VIX {es['vol']:.1f}), {es['position']}\n"
             f"NQ 1σ ±{nq['sd']:.0f} pts (VXN {nq['vol']:.1f}), {nq['position']}\n\n"
