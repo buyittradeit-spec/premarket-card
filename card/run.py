@@ -63,6 +63,10 @@ def main() -> int:
     img = render.render(lv, now, ROOT / "cards" / f"{stem}.png", target)
     text, alt = caption(lv, now, target), alt_text(lv)
     (ROOT / "cards" / f"{stem}.json").write_text(json.dumps({"levels": lv, "caption": text, "alt": alt}, indent=2))
+    # Fixed file the website (buyittradeit.com/levels/) and the app read every morning.
+    (ROOT / "cards" / "latest.json").write_text(json.dumps({
+        "date": stem, "generated": now.isoformat(timespec="minutes"),
+        "image": f"{stem}.png", "levels": lv}, indent=2))
     print(text, "\n")
 
     dry = os.getenv("DRY_RUN") == "1"
