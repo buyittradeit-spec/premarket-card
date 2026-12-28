@@ -1,0 +1,76 @@
+{
+  "levels": {
+    "ES": {
+      "contract": {
+        "yahoo": "ESH27.CME",
+        "code": "ESH7",
+        "label": "Mar '27",
+        "roll": "2027-03-11"
+      },
+      "prior_day": "2026-12-24",
+      "settle": 7493.5,
+      "last": 7446.75,
+      "change": -46.75,
+      "change_pct": -0.62,
+      "vol": 17.24,
+      "sd": 81.38,
+      "sd_levels": {
+        "+2\u03c3": 7656.25,
+        "+1\u03c3": 7575.0,
+        "+\u00bd\u03c3": 7534.25,
+        "-\u00bd\u03c3": 7452.75,
+        "-1\u03c3": 7412.0,
+        "-2\u03c3": 7330.75
+      },
+      "pivots": {
+        "R2": 7525.75,
+        "R1": 7509.5,
+        "P": 7483.75,
+        "S1": 7467.5,
+        "S2": 7441.75
+      },
+      "prior_high": 7499.75,
+      "prior_low": 7457.75,
+      "on_high": 7498.0,
+      "on_low": 7443.5,
+      "position": "0.6\u03c3 below settlement"
+    },
+    "NQ": {
+      "contract": {
+        "yahoo": "NQH27.CME",
+        "code": "NQH7",
+        "label": "Mar '27",
+        "roll": "2027-03-11"
+      },
+      "prior_day": "2026-12-24",
+      "settle": 28267.25,
+      "last": 27963.25,
+      "change": -304.0,
+      "change_pct": -1.08,
+      "vol": 20.14,
+      "sd": 358.63,
+      "sd_levels": {
+        "+2\u03c3": 28984.5,
+        "+1\u03c3": 28626.0,
+        "+\u00bd\u03c3": 28446.5,
+        "-\u00bd\u03c3": 28088.0,
+        "-1\u03c3": 27908.5,
+        "-2\u03c3": 27550.0
+      },
+      "pivots": {
+        "R2": 28485.0,
+        "R1": 28376.0,
+        "P": 28280.75,
+        "S1": 28171.75,
+        "S2": 28076.5
+      },
+      "prior_high": 28389.5,
+      "prior_low": 28185.25,
+      "on_high": 28283.0,
+      "on_low": 27861.0,
+      "position": "0.8\u03c3 below settlement"
+    }
+  },
+  "caption": "ES & NQ premarket levels, Mon Dec 28 (ESH7/NQH7)\n\nES 1\u03c3 \u00b181 pts (VIX 17.2), 0.6\u03c3 below settlement\nNQ 1\u03c3 \u00b1359 pts (VXN 20.1), 0.8\u03c3 below settlement\n\nbuyittradeit.com/expected-move\n#ES_F #NQ_F #futures #daytrading",
+  "alt": "Premarket levels card. ES: last 7,446.75, settlement 7,493.50. Std dev levels: +2\u03c3 7,656.25, +1\u03c3 7,575.00, +\u00bd\u03c3 7,534.25, -\u00bd\u03c3 7,452.75, -1\u03c3 7,412.00, -2\u03c3 7,330.75. Pivots: R2 7,525.75, R1 7,509.50, P 7,483.75, S1 7,467.50, S2 7,441.75. Overnight high 7,498.00, low 7,443.50. NQ: last 27,963.25, settlement 28,267.25. Std dev levels: +2\u03c3 28,984.50, +1\u03c3 28,626.00, +\u00bd\u03c3 28,446.50, -\u00bd\u03c3 28,088.00, -1\u03c3 27,908.50, -2\u03c3 27,550.00. Pivots: R2 28,485.00, R1 28,376.00, P 28,280.75, S1 28,171.75, S2 28,076.50. Overnight high 28,283.00, low 27,861.00. Not financial advice."
+}
